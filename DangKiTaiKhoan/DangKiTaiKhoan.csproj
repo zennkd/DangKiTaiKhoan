@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DevExpress.Images" Version="25.1.7" />
+    <PackageReference Include="DevExpress.Wpf.Core" Version="25.1.7" />
+    <PackageReference Include="DevExpress.Wpf.Themes.All" Version="25.1.7" />
+  </ItemGroup>
+
+</Project>

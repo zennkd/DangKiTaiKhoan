@@ -1,0 +1,1157 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "DevExpress.Data/25.1.7": {
+        "dependencies": {
+          "System.Drawing.Common": "8.0.15"
+        },
+        "runtime": {
+          "lib/net8.0/DevExpress.Data.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Data.Desktop/25.1.7": {
+        "dependencies": {
+          "DevExpress.Data": "25.1.7",
+          "DevExpress.Drawing": "25.1.7",
+          "System.Data.OleDb": "8.0.1"
+        },
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Data.Desktop.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Drawing/25.1.7": {
+        "dependencies": {
+          "DevExpress.Data": "25.1.7",
+          "System.Drawing.Common": "8.0.15"
+        },
+        "runtime": {
+          "lib/net8.0/DevExpress.Drawing.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Images/25.1.7": {
+        "dependencies": {
+          "DevExpress.Data": "25.1.7",
+          "DevExpress.Drawing": "25.1.7",
+          "System.Drawing.Common": "8.0.15"
+        },
+        "runtime": {
+          "lib/net8.0/DevExpress.Images.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Mvvm/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Mvvm.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Pdf.Core/25.1.7": {
+        "dependencies": {
+          "DevExpress.Data": "25.1.7",
+          "DevExpress.Drawing": "25.1.7",
+          "System.Drawing.Common": "8.0.15",
+          "System.Security.Cryptography.Pkcs": "8.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/DevExpress.Pdf.v25.1.Core.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Pdf.Drawing/25.1.7": {
+        "dependencies": {
+          "DevExpress.Data": "25.1.7",
+          "DevExpress.Drawing": "25.1.7",
+          "DevExpress.Pdf.Core": "25.1.7",
+          "System.Drawing.Common": "8.0.15"
+        },
+        "runtime": {
+          "lib/net8.0/DevExpress.Pdf.v25.1.Drawing.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Printing.Core/25.1.7": {
+        "dependencies": {
+          "DevExpress.Data": "25.1.7",
+          "DevExpress.Drawing": "25.1.7",
+          "DevExpress.Pdf.Core": "25.1.7",
+          "DevExpress.Pdf.Drawing": "25.1.7",
+          "System.Drawing.Common": "8.0.15",
+          "System.ServiceModel.Http": "8.1.2"
+        },
+        "runtime": {
+          "lib/net8.0/DevExpress.Printing.v25.1.Core.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Core/25.1.7": {
+        "dependencies": {
+          "DevExpress.Data": "25.1.7",
+          "DevExpress.Data.Desktop": "25.1.7",
+          "DevExpress.Drawing": "25.1.7",
+          "DevExpress.Mvvm": "25.1.7",
+          "DevExpress.Pdf.Core": "25.1.7",
+          "DevExpress.Printing.Core": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2019Colorful": "25.1.7"
+        },
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Core.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.All/25.1.7": {
+        "dependencies": {
+          "DevExpress.Wpf.Themes.DXStyle": "25.1.7",
+          "DevExpress.Wpf.Themes.LightGray": "25.1.7",
+          "DevExpress.Wpf.Themes.MetropolisDark": "25.1.7",
+          "DevExpress.Wpf.Themes.MetropolisLight": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2007Black": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2007Blue": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2007Silver": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2010Black": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2010Blue": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2010Silver": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2013": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2013DarkGray": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2013LightGray": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2016Black": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2016BlackSE": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2016Colorful": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2016ColorfulSE": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2016DarkGraySE": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2016White": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2016WhiteSE": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2019Black": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2019Colorful": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2019DarkGray": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2019HighContrast": "25.1.7",
+          "DevExpress.Wpf.Themes.Office2019White": "25.1.7",
+          "DevExpress.Wpf.Themes.Seven": "25.1.7",
+          "DevExpress.Wpf.Themes.TouchlineDark": "25.1.7",
+          "DevExpress.Wpf.Themes.VS2010": "25.1.7",
+          "DevExpress.Wpf.Themes.VS2017Blue": "25.1.7",
+          "DevExpress.Wpf.Themes.VS2017Dark": "25.1.7",
+          "DevExpress.Wpf.Themes.VS2017Light": "25.1.7",
+          "DevExpress.Wpf.Themes.VS2019Blue": "25.1.7",
+          "DevExpress.Wpf.Themes.VS2019Dark": "25.1.7",
+          "DevExpress.Wpf.Themes.VS2019Light": "25.1.7",
+          "DevExpress.Wpf.Themes.Win10Dark": "25.1.7",
+          "DevExpress.Wpf.Themes.Win10Light": "25.1.7",
+          "DevExpress.Wpf.Themes.Win11Dark": "25.1.7",
+          "DevExpress.Wpf.Themes.Win11Light": "25.1.7"
+        }
+      },
+      "DevExpress.Wpf.Themes.DXStyle/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.DXStyle.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.LightGray/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.LightGray.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.MetropolisDark/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.MetropolisDark.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.MetropolisLight/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.MetropolisLight.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2007Black/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2007Black.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2007Blue/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2007Blue.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2007Silver/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2007Silver.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2010Black/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2010Black.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2010Blue/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2010Blue.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2010Silver/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2010Silver.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2013/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2013.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2013DarkGray/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2013DarkGray.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2013LightGray/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2013LightGray.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2016Black/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2016Black.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2016BlackSE/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2016BlackSE.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2016Colorful/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2016Colorful.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2016ColorfulSE/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2016ColorfulSE.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2016DarkGraySE/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2016DarkGraySE.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2016White/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2016White.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2016WhiteSE/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2016WhiteSE.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2019Black/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2019Black.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2019Colorful/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2019Colorful.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2019DarkGray/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2019DarkGray.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2019HighContrast/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2019HighContrast.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Office2019White/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Office2019White.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Seven/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Seven.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.TouchlineDark/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.TouchlineDark.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.VS2010/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.VS2010.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.VS2017Blue/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.VS2017Blue.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.VS2017Dark/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.VS2017Dark.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.VS2017Light/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.VS2017Light.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.VS2019Blue/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.VS2019Blue.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.VS2019Dark/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.VS2019Dark.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.VS2019Light/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.VS2019Light.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Win10Dark/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Win10Dark.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Win10Light/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Win10Light.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Win11Dark/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Win11Dark.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "DevExpress.Wpf.Themes.Win11Light/25.1.7": {
+        "runtime": {
+          "lib/net8.0-windows/DevExpress.Xpf.Themes.Win11Light.v25.1.dll": {
+            "assemblyVersion": "25.1.7.0",
+            "fileVersion": "25.1.7.0"
+          }
+        }
+      },
+      "Microsoft.Extensions.ObjectPool/8.0.10": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.ObjectPool.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46804"
+          }
+        }
+      },
+      "Microsoft.Win32.SystemEvents/8.0.0": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Win32.SystemEvents.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/Microsoft.Win32.SystemEvents.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "System.Configuration.ConfigurationManager/8.0.1": {
+        "dependencies": {
+          "System.Diagnostics.EventLog": "8.0.1",
+          "System.Security.Cryptography.ProtectedData": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/System.Configuration.ConfigurationManager.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "System.Data.OleDb/8.0.1": {
+        "dependencies": {
+          "System.Configuration.ConfigurationManager": "8.0.1",
+          "System.Diagnostics.PerformanceCounter": "8.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/System.Data.OleDb.dll": {
+            "assemblyVersion": "8.0.0.1",
+            "fileVersion": "8.0.1024.46610"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Data.OleDb.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.1",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "System.Diagnostics.EventLog/8.0.1": {
+        "runtime": {
+          "lib/net8.0/System.Diagnostics.EventLog.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Diagnostics.EventLog.Messages.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "System.Diagnostics.PerformanceCounter/8.0.1": {
+        "dependencies": {
+          "System.Configuration.ConfigurationManager": "8.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/System.Diagnostics.PerformanceCounter.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Diagnostics.PerformanceCounter.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "System.Drawing.Common/8.0.15": {
+        "dependencies": {
+          "Microsoft.Win32.SystemEvents": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/System.Drawing.Common.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1525.16501"
+          }
+        }
+      },
+      "System.Security.Cryptography.Pkcs/8.0.1": {
+        "runtime": {
+          "lib/net8.0/System.Security.Cryptography.Pkcs.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Security.Cryptography.Pkcs.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "System.Security.Cryptography.ProtectedData/8.0.0": {
+        "runtime": {
+          "lib/net8.0/System.Security.Cryptography.ProtectedData.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "System.Security.Cryptography.Xml/8.0.2": {
+        "dependencies": {
+          "System.Security.Cryptography.Pkcs": "8.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/System.Security.Cryptography.Xml.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "System.ServiceModel.Http/8.1.2": {
+        "dependencies": {
+          "System.ServiceModel.Primitives": "8.1.2"
+        },
+        "runtime": {
+          "lib/net8.0/System.ServiceModel.Http.dll": {
+            "assemblyVersion": "8.1.2.0",
+            "fileVersion": "8.100.225.15402"
+          }
+        },
+        "resources": {
+          "lib/net8.0/cs/System.ServiceModel.Http.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net8.0/de/System.ServiceModel.Http.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net8.0/es/System.ServiceModel.Http.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net8.0/fr/System.ServiceModel.Http.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net8.0/it/System.ServiceModel.Http.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net8.0/ja/System.ServiceModel.Http.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net8.0/ko/System.ServiceModel.Http.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net8.0/pl/System.ServiceModel.Http.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net8.0/pt-BR/System.ServiceModel.Http.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net8.0/ru/System.ServiceModel.Http.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net8.0/tr/System.ServiceModel.Http.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net8.0/zh-Hans/System.ServiceModel.Http.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net8.0/zh-Hant/System.ServiceModel.Http.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "System.ServiceModel.Primitives/8.1.2": {
+        "dependencies": {
+          "Microsoft.Extensions.ObjectPool": "8.0.10",
+          "System.Security.Cryptography.Xml": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/System.ServiceModel.Duplex.dll": {
+            "assemblyVersion": "8.1.2.0",
+            "fileVersion": "8.100.225.15402"
+          },
+          "lib/net8.0/System.ServiceModel.Primitives.dll": {
+            "assemblyVersion": "8.1.2.0",
+            "fileVersion": "8.100.225.15402"
+          },
+          "lib/net8.0/System.ServiceModel.Security.dll": {
+            "assemblyVersion": "8.1.2.0",
+            "fileVersion": "8.100.225.15402"
+          },
+          "lib/net8.0/System.ServiceModel.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "8.100.225.15402"
+          }
+        },
+        "resources": {
+          "lib/net8.0/cs/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net8.0/de/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net8.0/es/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net8.0/fr/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net8.0/it/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net8.0/ja/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net8.0/ko/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net8.0/pl/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net8.0/pt-BR/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net8.0/ru/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net8.0/tr/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net8.0/zh-Hans/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net8.0/zh-Hant/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DevExpress.Data/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eihYSUDCuiEBbyRjbG/nBUC6JZ32sFqSqU0y6MceP523NY9YQfg80zX+YXB1tt3Z43PQTSRe4dC6CyAzhW2C3Q==",
+      "path": "devexpress.data/25.1.7",
+      "hashPath": "devexpress.data.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Data.Desktop/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-f834MUJpjuMbokzAd5eyPaCcI03r6hfik+TfLbrStRT19td5MNPZ5CvWXQni7B5tPlOE6TzKYMbp8UNmtuPyyA==",
+      "path": "devexpress.data.desktop/25.1.7",
+      "hashPath": "devexpress.data.desktop.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Drawing/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Z6T0nbRQkI2Qd/dXx2yh2TBt26R3SVvLmAvF7KCTPcrEM0jgDplie32AUWZlYMCj9eJOfftKhIuW6nMQkiyBwQ==",
+      "path": "devexpress.drawing/25.1.7",
+      "hashPath": "devexpress.drawing.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Images/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qh9Uq2bVBhis0XdyKkulzZsLQLSQfZQhqJxxbWWBcSym/87zPt/31Rau2Rp76Bth9Hs4nlGamk75zz3UYVfmpg==",
+      "path": "devexpress.images/25.1.7",
+      "hashPath": "devexpress.images.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Mvvm/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4Wwd73uZt6p2L2uz0DOc+5AVdheKujd9KU5Qvk2kO43gVfLKcY/AYxlNDd/TI7kScbEqJ3ZtO+U5EeiRzxTvMQ==",
+      "path": "devexpress.mvvm/25.1.7",
+      "hashPath": "devexpress.mvvm.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Pdf.Core/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-r7kQ0GLSFigAdYGp7Y2V8PUDIulSfFj22RE5+zmZLue4o7vM8RC0iPblcCtcc3TErAmolZKO3SBdRcsJ4jqAHQ==",
+      "path": "devexpress.pdf.core/25.1.7",
+      "hashPath": "devexpress.pdf.core.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Pdf.Drawing/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OXvYJ6Sj5H1ieRGp5ItydcTXKtctB/JYBjsUP+YcycCJ/0Fght2T9XCXh/fmEgAML8c3/TqgXrUvGspyQ0izlQ==",
+      "path": "devexpress.pdf.drawing/25.1.7",
+      "hashPath": "devexpress.pdf.drawing.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Printing.Core/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sgyO3FAR0bi43EBH2rVa0japryo7cJt/vQbNmMF9dfMzJPOkkr+PBDG2MI+jWZkMd+6GFF/ICbXABm11uiX8uw==",
+      "path": "devexpress.printing.core/25.1.7",
+      "hashPath": "devexpress.printing.core.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Core/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DB7j3HDSpDdWLJPYSbOYFM7+AJ9Z3V3ud3vMdu1qHlDaGPkBeH3X7caLPoUlqJ9obguhj+w3afQdgwgipch5ag==",
+      "path": "devexpress.wpf.core/25.1.7",
+      "hashPath": "devexpress.wpf.core.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.All/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0CX7l1dRSEzkwavFO9UGLdCFkyhioiGHojE7jhghNgIzgKNJkc278TlWU0Wcl7yFDgxKD3fH8b4MFMp2maQubg==",
+      "path": "devexpress.wpf.themes.all/25.1.7",
+      "hashPath": "devexpress.wpf.themes.all.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.DXStyle/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-35F02C4F1s94UzE0OvLlbH89fmkawDnLapcsd5cjrNBXiNJ/vbKy+F78BdjY/qfk9IO/q8NG3PFcbz3QAbBgsg==",
+      "path": "devexpress.wpf.themes.dxstyle/25.1.7",
+      "hashPath": "devexpress.wpf.themes.dxstyle.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.LightGray/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bthF/nR7O8MVMtsUhJ+LPBweMrBxvP5pdr3q0IPw8ChBySl1xkes9A8lftwWgQBodnlPgVGVhrKjiI0VM7iG7g==",
+      "path": "devexpress.wpf.themes.lightgray/25.1.7",
+      "hashPath": "devexpress.wpf.themes.lightgray.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.MetropolisDark/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rcuo3amnVPJ8Xa6lWNrqHJJuwe8Rw6PrMu8Wdx3MJ5vGGm7l9MGrFSBx/+aSku6amna06FOyOn+BiNblDH6lzA==",
+      "path": "devexpress.wpf.themes.metropolisdark/25.1.7",
+      "hashPath": "devexpress.wpf.themes.metropolisdark.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.MetropolisLight/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tOwPV9dk0P3WZiGEgaLitumkr66mlAS/cASAlBZ1aUefwLVcmCbuclk2s1K73glEXtki4tss42IJF6CTL1FBxw==",
+      "path": "devexpress.wpf.themes.metropolislight/25.1.7",
+      "hashPath": "devexpress.wpf.themes.metropolislight.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2007Black/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PcDMGbIZBhddDEOR1vYyC+xuC7StTJWi0+NzW0wSQfn404IRgJ3IKy34inXqmMZo5I+9mbT0B275NaGCNHd/Eg==",
+      "path": "devexpress.wpf.themes.office2007black/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2007black.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2007Blue/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5IRnLKuZZ/CET+lLq/OHGyvjxh8z+pZpLVJHxsVoW0+ns4da0aa7AqshiuYy2q+isb+OHGJTYPAc8rNnEAjvZg==",
+      "path": "devexpress.wpf.themes.office2007blue/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2007blue.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2007Silver/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0Ytoy8Y6Cztj9jnceb/hqHFofaK9xytGGCmViz/W+SVN3Wt7u/pS9Cn/0vQFFSaDLUAFWimjhsroFTmp/vm5ew==",
+      "path": "devexpress.wpf.themes.office2007silver/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2007silver.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2010Black/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-FolfIBGaiqKoaqHJbRiW+VQQTfP2rD8At/0CmHJQTSlD4hBn2FDy0kUhiNmJy62mJa7U/EowtrUDzW0w+dUVKg==",
+      "path": "devexpress.wpf.themes.office2010black/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2010black.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2010Blue/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Pd+p0sHa+JQZujIwWtxytVZpKbbXt+447nvn2NjRcbfs186BySRvVXoZoVjPTMagF3vWnvoT+MxBH3q7wRcZBg==",
+      "path": "devexpress.wpf.themes.office2010blue/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2010blue.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2010Silver/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pBBpOnBwO3xaKzMbsI1xtnRXGYwVYbEOohTDoW72vJzXQW1zPwtnnzZatH5AePTEv65NnQeseltC3uN+Sfhl3Q==",
+      "path": "devexpress.wpf.themes.office2010silver/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2010silver.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2013/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nbR1VisO+2QeY7ixF49PGnc7aGOKpv20yU5/uQo5BvBUrE8iXfvkC16VV7kHarDdtAt9H/FhCLaLrsbyw0X6yg==",
+      "path": "devexpress.wpf.themes.office2013/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2013.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2013DarkGray/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pFHeKAB1zL6Nmae8iBMiUnji47ZVuHf5vdevsJFPtrjjeTVLbZPfy5/mPN26QChuy8yVo/qiu0lSFvPlNSL0Aw==",
+      "path": "devexpress.wpf.themes.office2013darkgray/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2013darkgray.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2013LightGray/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iEJVUjUBszJk8R7/pUFwJHjJTR5egUZibH3KSE6wuHoUUfrAqxfNSMEqRiTOKactvmuV4Ao5xuK6RILGTWTtUQ==",
+      "path": "devexpress.wpf.themes.office2013lightgray/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2013lightgray.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2016Black/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vbKrX9pVywyXWGRW75Mh5VGhI4uQF0a3a8+02A8kG1AMFvJQkE9HOdBgEJIQib4hZFZfv0dtKMyisRklR0o58A==",
+      "path": "devexpress.wpf.themes.office2016black/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2016black.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2016BlackSE/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Yvd9CQLIeg1aYItKhFpB8ma/4LerABQEh1dRJS3KE7F9ecyVX+J39WrffPfqJ4KSLUYB4e/xjmiDuiJE8b8Uwg==",
+      "path": "devexpress.wpf.themes.office2016blackse/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2016blackse.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2016Colorful/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZtQYRqk0rHTA5GVh8EakAiIsq+W6d2d3EtdbWTT4yCnX/tE5vlr9YfUD36sH1Vejz3dLl6PJ1wMMRbSKCNrRUg==",
+      "path": "devexpress.wpf.themes.office2016colorful/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2016colorful.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2016ColorfulSE/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1z0j6pWdbUWFpAz7+TEIVMyeWNQTJDEGZobMosWzU+l2c0zZgPf4jsgOQ+xg9dQQbWRZi8kntC8D2V9OzLxgKw==",
+      "path": "devexpress.wpf.themes.office2016colorfulse/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2016colorfulse.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2016DarkGraySE/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-cND9oxOWGxehrUNoFvutHK1Ha2ZI/PmkJik6sw1wWA3Tm3aVDvw21hdMiBfHYuw4jpHeTMBUmrY+byJCql3bfw==",
+      "path": "devexpress.wpf.themes.office2016darkgrayse/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2016darkgrayse.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2016White/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MwNjWv0gq2/qNnzJdUwCdRultmmyo2tjL/Ug+Qquu0CWA3NVwyR3CYBtmBntpOeZU5ePw1x8fPM94amfK+XeRQ==",
+      "path": "devexpress.wpf.themes.office2016white/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2016white.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2016WhiteSE/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eU7bdzWLngxX50qnYGVPmipoGThOWWb67g36IP0aArwcxNFXTuR4+kuqMieZ7KTJiBg4qUuBObj5i8plRXvPzw==",
+      "path": "devexpress.wpf.themes.office2016whitese/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2016whitese.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2019Black/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-N6cXqVz7CSPqxu9UpNa0PWSgGj7+JRAMGrfKL1z1FjPNYHxFT9kihynqqi93UNRWZFovCAPZmA18rJpxd94mdQ==",
+      "path": "devexpress.wpf.themes.office2019black/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2019black.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2019Colorful/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sig260Tq+5chpjVLBRmwML8GilHES/F1YiQxhSuzGxwxpYD2Szkv4K2UgKOCPsqPkVhFDvij/7q31Gp8phnMFA==",
+      "path": "devexpress.wpf.themes.office2019colorful/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2019colorful.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2019DarkGray/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3lhKeveS/u49A2wekL0RwFPDr/069V4IqQezBqMtPCTKiNexvXaEL8Y9EjPOCjNOHFnPHDcSfCp0aIqkwxKLWA==",
+      "path": "devexpress.wpf.themes.office2019darkgray/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2019darkgray.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2019HighContrast/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PBJFoXq3ksida2h00cT35HlIFrX0woV/N7ewdq556qhVo/BXw1GLllTLfKmiE9m5rls4z9lTUhcGTywFkIHgxQ==",
+      "path": "devexpress.wpf.themes.office2019highcontrast/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2019highcontrast.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Office2019White/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wB2xwXfLaaXQg2GIaXBBPUP0fMdJnWhTkODNM/lCtkCjJspvqPVKEZ/BQ2/eK0qMEm1FMwj4RHjtlAxczIbAUQ==",
+      "path": "devexpress.wpf.themes.office2019white/25.1.7",
+      "hashPath": "devexpress.wpf.themes.office2019white.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Seven/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nUDd+D0Iw3oXjNuJGg8NoboPcORPWDc2BRVG4k7b3P4DUw+vqBoyXlEYtUx1WrnBAbI1701vw/89W3a7814v1Q==",
+      "path": "devexpress.wpf.themes.seven/25.1.7",
+      "hashPath": "devexpress.wpf.themes.seven.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.TouchlineDark/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jr/nKKR3EM2gL6QtdjZixgFn1w4WWzT6JjKCSg0DHxlX8K4/PrNft4Y52+j1wuDE9HdM13l2WCz0o2RKxs86LQ==",
+      "path": "devexpress.wpf.themes.touchlinedark/25.1.7",
+      "hashPath": "devexpress.wpf.themes.touchlinedark.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.VS2010/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-T//yOrVQLcN9s3aNSzBlotdltHl6B55YEoczpKK7WB+mPH6SlNlsXW47ZjhgdflobHZqt1qNiRtTbYj3HL4k3A==",
+      "path": "devexpress.wpf.themes.vs2010/25.1.7",
+      "hashPath": "devexpress.wpf.themes.vs2010.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.VS2017Blue/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wz30oG5APHeabucz36KLq/77/q/9Sc3VZwyqaHxZOA65zXRWnduAas8iFnNuQZdRlZNo7ykJOfD4bTSiyBCQsg==",
+      "path": "devexpress.wpf.themes.vs2017blue/25.1.7",
+      "hashPath": "devexpress.wpf.themes.vs2017blue.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.VS2017Dark/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dRSEVEj4gZ0eCkEcq/M7TpbuWfC5TPMBRQ19zE/ZlwbhLpSPP/Kttl6EJP234t9gi0TSPKmFm1Q+rISG5dNwSQ==",
+      "path": "devexpress.wpf.themes.vs2017dark/25.1.7",
+      "hashPath": "devexpress.wpf.themes.vs2017dark.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.VS2017Light/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7OQrcFf4MpmKMoLhmzo6heeNyJbSTW69v7TK600Zr2Sx/0Udzxvcaa2PfcJiJj8LQqHPD9Xpyw3fgDaOHfNuBg==",
+      "path": "devexpress.wpf.themes.vs2017light/25.1.7",
+      "hashPath": "devexpress.wpf.themes.vs2017light.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.VS2019Blue/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9TVQalnegoVVuapEbjkIiK3GhtKfUfjIm5U9QJwGKEZRaKaSixYDQxmucK/DsbySOQfcrriIRLcxdUb/VC8QoA==",
+      "path": "devexpress.wpf.themes.vs2019blue/25.1.7",
+      "hashPath": "devexpress.wpf.themes.vs2019blue.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.VS2019Dark/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qUGuSth0rylp0W9gBEkBJKuvnG2Kpbtbbv+eZgmMfmMClg2OrZsYTXEEIc3Y9BhD+Qfjof9NLCml3SJoKqTqAQ==",
+      "path": "devexpress.wpf.themes.vs2019dark/25.1.7",
+      "hashPath": "devexpress.wpf.themes.vs2019dark.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.VS2019Light/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mXCmJsIyM9OdbngG13D7sGrXRaAKIwNvwomvh+Rbd6Z1usCp0fiC9Ijp7g79D5Yl+d0VobD7fu5e+cdbmPscQQ==",
+      "path": "devexpress.wpf.themes.vs2019light/25.1.7",
+      "hashPath": "devexpress.wpf.themes.vs2019light.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Win10Dark/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VuRvEj47eT9zh286zbomwSiS/n2ok4N7oxirB25ZtdL9fGC6GUklq7Pblr0c2xeugVkkP8nxzUUggE1i5HAKFw==",
+      "path": "devexpress.wpf.themes.win10dark/25.1.7",
+      "hashPath": "devexpress.wpf.themes.win10dark.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Win10Light/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-x2CT4Va46JDxkWddEU6hyO4+kKTdcghYhgLR/RTJgMN/bf4QznbjdeEBLWSIdYBwo6uo/6dPGhW9/R0fSIiGXw==",
+      "path": "devexpress.wpf.themes.win10light/25.1.7",
+      "hashPath": "devexpress.wpf.themes.win10light.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Win11Dark/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NfbCVyM4B/aGVfaNJ1BQt8eNlLGsOMt2rG/BzwB4/hFddTlD7XKVBanIj0GAkIwqnx0fc1IAwkao+yzc5Y5vrQ==",
+      "path": "devexpress.wpf.themes.win11dark/25.1.7",
+      "hashPath": "devexpress.wpf.themes.win11dark.25.1.7.nupkg.sha512"
+    },
+    "DevExpress.Wpf.Themes.Win11Light/25.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Kk5yJC+BUGytSjYwldO9+O30e21afmJSWaHPQOZkyi92YPxVeLME9HO+yvTAh6yuzy8fz0fjKdqJ/2vmx0noyw==",
+      "path": "devexpress.wpf.themes.win11light/25.1.7",
+      "hashPath": "devexpress.wpf.themes.win11light.25.1.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.ObjectPool/8.0.10": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-u7gAG7JgxF8VSJUGPSudAcPxOt+ymJKQCSxNRxiuKV+klCQbHljQR75SilpedCTfhPWDhtUwIJpnDVtspr9nMg==",
+      "path": "microsoft.extensions.objectpool/8.0.10",
+      "hashPath": "microsoft.extensions.objectpool.8.0.10.nupkg.sha512"
+    },
+    "Microsoft.Win32.SystemEvents/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9opKRyOKMCi2xJ7Bj7kxtZ1r9vbzosMvRrdEhVhDz8j8MoBGgB+WmC94yH839NPH+BclAjtQ/pyagvi/8gDLkw==",
+      "path": "microsoft.win32.systemevents/8.0.0",
+      "hashPath": "microsoft.win32.systemevents.8.0.0.nupkg.sha512"
+    },
+    "System.Configuration.ConfigurationManager/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gPYFPDyohW2gXNhdQRSjtmeS6FymL2crg4Sral1wtvEJ7DUqFCDWDVbbLobASbzxfic8U1hQEdC7hmg9LHncMw==",
+      "path": "system.configuration.configurationmanager/8.0.1",
+      "hashPath": "system.configuration.configurationmanager.8.0.1.nupkg.sha512"
+    },
+    "System.Data.OleDb/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RO+/y2ggU5956uQDRXdjA1e2l5yJ4rTWNX76eZ+3sgtYGqGapCe2kQCyiUci+/y6Fyb21Irp4RQEdfrIiuYrxQ==",
+      "path": "system.data.oledb/8.0.1",
+      "hashPath": "system.data.oledb.8.0.1.nupkg.sha512"
+    },
+    "System.Diagnostics.EventLog/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-n1ZP7NM2Gkn/MgD8+eOT5MulMj6wfeQMNS2Pizvq5GHCZfjlFMXV2irQlQmJhwA2VABC57M0auudO89Iu2uRLg==",
+      "path": "system.diagnostics.eventlog/8.0.1",
+      "hashPath": "system.diagnostics.eventlog.8.0.1.nupkg.sha512"
+    },
+    "System.Diagnostics.PerformanceCounter/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9RfEDiEjlUADeThs8IPdDVTXSnPRSqjfgTQJALpmGFPKC0k2mbdufOXnb/9JZ4I0TkmxOfy3VTJxrHOJSs8cXg==",
+      "path": "system.diagnostics.performancecounter/8.0.1",
+      "hashPath": "system.diagnostics.performancecounter.8.0.1.nupkg.sha512"
+    },
+    "System.Drawing.Common/8.0.15": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qe9ADU4LlSDEluFw6UCvnhUX43iu1rfIi4u3cpQ37DjFDbwyWGRrDM5gypYj1IQuAVRnMHqOyFbCjtCvijN2cA==",
+      "path": "system.drawing.common/8.0.15",
+      "hashPath": "system.drawing.common.8.0.15.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Pkcs/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CoCRHFym33aUSf/NtWSVSZa99dkd0Hm7OCZUxORBjRB16LNhIEOf8THPqzIYlvKM0nNDAPTRBa1FxEECrgaxxA==",
+      "path": "system.security.cryptography.pkcs/8.0.1",
+      "hashPath": "system.security.cryptography.pkcs.8.0.1.nupkg.sha512"
+    },
+    "System.Security.Cryptography.ProtectedData/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+TUFINV2q2ifyXauQXRwy4CiBhqvDEDZeVJU7qfxya4aRYOKzVBpN+4acx25VcPB9ywUN6C0n8drWl110PhZEg==",
+      "path": "system.security.cryptography.protecteddata/8.0.0",
+      "hashPath": "system.security.cryptography.protecteddata.8.0.0.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Xml/8.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aDM/wm0ZGEZ6ZYJLzgqjp2FZdHbDHh6/OmpGfb7AdZ105zYmPn/83JRU2xLIbwgoNz9U1SLUTJN0v5th3qmvjA==",
+      "path": "system.security.cryptography.xml/8.0.2",
+      "hashPath": "system.security.cryptography.xml.8.0.2.nupkg.sha512"
+    },
+    "System.ServiceModel.Http/8.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2HoneRUCHB8kKQcuAladR16mIHuyi5f9DrrNnTjkaICv5X7YuwoI7GSrp9GTkRSxC4ddNcjMdwE01Rm0sPgoMw==",
+      "path": "system.servicemodel.http/8.1.2",
+      "hashPath": "system.servicemodel.http.8.1.2.nupkg.sha512"
+    },
+    "System.ServiceModel.Primitives/8.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xlJ07FAUSDjPL/GhvVY1/KVPWn2ce056X4nHPwqAa5rkNLiNN5rqh6VcgMUoF6J7ckwhkVJ1vVx/K/47nyyR9g==",
+      "path": "system.servicemodel.primitives/8.1.2",
+      "hashPath": "system.servicemodel.primitives.8.1.2.nupkg.sha512"
+    }
+  }
+}
